@@ -1,0 +1,290 @@
+{% extends "base.html" %}
+
+{% block title %}
+IP2LOC Dashboard
+{% endblock %}
+
+{% block page_title %}
+IP2LOC Dashboard
+{% endblock %}
+
+{% block content %}
+
+<div class="container-fluid">
+
+    <!-- Page Header -->
+
+    <div class="row mb-4">
+
+        <div class="col-lg-12">
+
+            <div class="dashboard-card">
+
+                <div class="card-header-custom">
+
+                    <div>
+
+                        <h3>Generate CSV Files</h3>
+
+                        <p>
+                            Select one or more countries to generate IP2LOC CSV files.
+                        </p>
+
+                    </div>
+
+                    <!-- <div>
+
+                        <span class="badge bg-success fs-6">
+                            Ready
+                        </span>
+
+                    </div> -->
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Country Cards -->
+
+    <div class="row g-4">
+
+        <!-- USA -->
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="country-card" data-country="usa">
+
+                <input
+                    type="checkbox"
+                    id="usa"
+                    class="country-checkbox"
+                    value="usa">
+
+                <label for="usa">
+
+                    <div class="country-flag">
+
+                        🇺🇸
+
+                    </div>
+
+                    <h4>
+
+                        USA
+
+                    </h4>
+
+                    <p>
+
+                        Generate USA CSV
+
+                    </p>
+
+                    <div class="country-status">
+
+                        <span class="status-dot"></span>
+
+                        Ready
+
+                    </div>
+
+                </label>
+
+            </div>
+
+        </div>
+
+        <!-- Canada -->
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="country-card" data-country="canada">
+
+                <input
+                    type="checkbox"
+                    id="canada"
+                    class="country-checkbox"
+                    value="canada">
+
+                <label for="canada">
+
+                    <div class="country-flag">
+
+                        🇨🇦
+
+                    </div>
+
+                    <h4>
+
+                        Canada
+
+                    </h4>
+
+                    <p>
+
+                        Generate Canada CSV
+
+                    </p>
+
+                    <div class="country-status">
+
+                        <span class="status-dot"></span>
+
+                        Ready
+
+                    </div>
+
+                </label>
+
+            </div>
+
+        </div>
+
+        <!-- India -->
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="country-card" data-country="india">
+
+                <input
+                    type="checkbox"
+                    id="india"
+                    class="country-checkbox"
+                    value="india">
+
+                <label for="india">
+
+                    <div class="country-flag">
+
+                        🇮🇳
+
+                    </div>
+
+                    <h4>
+
+                        India
+
+                    </h4>
+
+                    <p>
+
+                        Generate India CSV
+
+                    </p>
+
+                    <div class="country-status">
+
+                        <span class="status-dot"></span>
+
+                        Ready
+
+                    </div>
+
+                </label>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Select All -->
+
+    <div class="row mt-5">
+
+        <div class="col-lg-12">
+
+            <div class="dashboard-card">
+
+                <div class="form-check">
+
+                    <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="selectAll">
+
+                    <label
+                        class="form-check-label"
+                        for="selectAll">
+
+                        Select All Countries
+
+                    </label>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Action Buttons -->
+
+    <div class="row mt-4">
+
+        <div class="col-lg-12">
+
+            <div class="action-buttons">
+
+                <button
+                    id="generateCSV"
+                    class="btn btn-primary btn-lg">
+
+                    <i class="fa-solid fa-file-csv"></i>
+
+                    Generate CSV
+
+                </button>
+
+                <button
+                    class="btn btn-outline-secondary btn-lg"
+                    id="clearSelection">
+
+                    <i class="fa-solid fa-eraser"></i>
+
+                    Clear Selection
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Future Status Section -->
+
+    <div class="row mt-5">
+
+        <div class="col-lg-12">
+
+            <div class="dashboard-card">
+
+                <h5>
+
+                    Processing Status
+
+                </h5>
+
+                <hr>
+
+                <div class="status-box">
+
+                    Waiting for user action...
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
